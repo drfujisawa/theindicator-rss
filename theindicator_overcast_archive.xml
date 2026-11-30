@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Fri, 27 Nov 2026 08:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:00:18 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Episode 500! And Jobs Friday</title>
+      <description>Two reasons to blow the airhorn today: it's Jobs Friday, and The Indicator's 500th episode!</description>
+      <pubDate>Fri, 10 Jan 2020 16:57:14 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/10/795368545/episode-500-and-jobs-friday</link>
+      <guid isPermaLink="false">795368545</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200110_indicator_200110_jobs_friday_final_1-1be6477f-f0a1-477b-aadb-7cd14defe636.mp3?d=571&amp;size=9122081&amp;e=795368545&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9122081" type="audio/mpeg" />
+      <itunes:title>Episode 500! And Jobs Friday</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>What To Watch In 2020</title>
       <description>Predictions can be a fool's errand. Instead, we take a look at economic trends that we're planning to keep an eye on this year.</description>
