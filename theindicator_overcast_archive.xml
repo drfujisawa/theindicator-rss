@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Mon, 30 Nov 2026 08:00:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:13 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>How Trade Wars Fill The Swamp</title>
+      <description>How lobbyists' campaigns for exclusions to the trade war have skewed incentives and disadvantaged small businesses.</description>
+      <pubDate>Mon, 13 Jan 2020 16:45:41 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/13/796011798/how-trade-wars-fill-the-swamp</link>
+      <guid isPermaLink="false">796011798</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200113_indicator_201301_lydia_depillis_q_a_tariffs_final-687e9502-37bd-44a1-92e7-f6888becdff7.mp3?d=594&amp;size=9496130&amp;e=796011798&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9496130" type="audio/mpeg" />
+      <itunes:title>How Trade Wars Fill The Swamp</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Episode 500! And Jobs Friday</title>
       <description>Two reasons to blow the airhorn today: it's Jobs Friday, and The Indicator's 500th episode!</description>
