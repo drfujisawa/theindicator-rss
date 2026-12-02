@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 08:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>How Amazon's Counterfeit Products Threaten Safety</title>
+      <description>Over half of sales on Amazon are from third-party sellers, some of whom are selling counterfeit goods. Faulty car seats are threatening children's safety, but is Amazon being held liable?</description>
+      <pubDate>Tue, 14 Jan 2020 14:50:00 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/14/796296810/how-amazons-counterfeit-products-threaten-safety</link>
+      <guid isPermaLink="false">796296810</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200114_indicator_200114_amazon_counterfeits_final-403575f5-633d-4ec5-a5ac-731cb73f519a.mp3?d=599&amp;size=9569105&amp;e=796296810&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9569105" type="audio/mpeg" />
+      <itunes:title>How Amazon's Counterfeit Products Threaten Safety</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>How Trade Wars Fill The Swamp</title>
       <description>How lobbyists' campaigns for exclusions to the trade war have skewed incentives and disadvantaged small businesses.</description>
