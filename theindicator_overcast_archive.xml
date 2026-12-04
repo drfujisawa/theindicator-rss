@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 08:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:48:37 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>China Trade Deal: A Truce Awakens?</title>
+      <description>The U.S. and China signed a trade deal yesterday - one where China has pledged to buy $200 billion worth of U.S. goods over the next two years. Seems like a big win for the U.S., but is it?</description>
+      <pubDate>Thu, 16 Jan 2020 16:27:08 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/16/797100293/china-trade-deal-a-truce-awakens</link>
+      <guid isPermaLink="false">797100293</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200116_indicator_201016_trade_war_deal_draft-d0791ad9-3835-44a3-a0aa-99d4000ac3ed.mp3?d=586&amp;size=9358520&amp;e=797100293&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9358520" type="audio/mpeg" />
+      <itunes:title>China Trade Deal: A Truce Awakens?</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>How The FCC Is Trying To Take On Robocalls</title>
       <description>In October 2019, Americans received a record number of robocalls: 5.7 billion. We talked to Los Angeles Times columnist David Lazarus about these pesky calls and how we can avoid them.</description>
