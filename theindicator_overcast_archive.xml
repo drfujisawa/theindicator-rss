@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Fri, 04 Dec 2026 15:48:37 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>A Bag of Bolívares: And Other Indicators From Venezuela</title>
+      <description>Venezuela started 2019 with rolling blackouts, hyperinflation, and crippling food shortages. Things have actually gotten a little better, mostly thanks to the economic innovations of everyday people.</description>
+      <pubDate>Fri, 17 Jan 2020 17:37:15 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/17/797409100/a-bag-of-bol-vares-and-other-indicators-from-venezuela</link>
+      <guid isPermaLink="false">797409100</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200117_indicator_200117_venezuela_follow_up_final-89330624-2d59-4c2e-a335-1694be47a06d.mp3?d=594&amp;size=9491960&amp;e=797409100&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9491960" type="audio/mpeg" />
+      <itunes:title>A Bag of Bolívares: And Other Indicators From Venezuela</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>China Trade Deal: A Truce Awakens?</title>
       <description>The U.S. and China signed a trade deal yesterday - one where China has pledged to buy $200 billion worth of U.S. goods over the next two years. Seems like a big win for the U.S., but is it?</description>
