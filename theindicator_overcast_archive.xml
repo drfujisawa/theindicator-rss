@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:35:03 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Can You Name Five Fine Artists That Are Women?</title>
+      <description>On average, work by women artists sells for 40% less than work by male artists. Their work also represents just a small sliver of what's displayed in museums. So, how did women get shut out of the art world?</description>
+      <pubDate>Tue, 21 Jan 2020 17:09:00 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/21/798248159/can-you-name-five-fine-artists-that-are-women</link>
+      <guid isPermaLink="false">798248159</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200121_indicator_200110_lady_artists_corrected_final-2a264699-16b6-409f-aad2-4440674ef4e8.mp3?d=611&amp;size=9763844&amp;e=798248159&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9763844" type="audio/mpeg" />
+      <itunes:title>Can You Name Five Fine Artists That Are Women?</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>A Bag of Bolívares: And Other Indicators From Venezuela</title>
       <description>Venezuela started 2019 with rolling blackouts, hyperinflation, and crippling food shortages. Things have actually gotten a little better, mostly thanks to the economic innovations of everyday people.</description>
