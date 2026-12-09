@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Tue, 08 Dec 2026 11:35:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:00:13 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Dueling Indicators: Stock Market Edition</title>
+      <description>Stacey and Cardiff face off on the question of whether the stock market is overvalued or undervalued.</description>
+      <pubDate>Wed, 22 Jan 2020 18:27:06 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/22/798710435/dueling-indicators-stock-market-edition</link>
+      <guid isPermaLink="false">798710435</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200122_indicator_200122_dueling_indicators_stock_market__final-1cdca05e-76bf-4aa7-9002-1e7fe597eb7d.mp3?d=598&amp;size=9550757&amp;e=798710435&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9550757" type="audio/mpeg" />
+      <itunes:title>Dueling Indicators: Stock Market Edition</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Can You Name Five Fine Artists That Are Women?</title>
       <description>On average, work by women artists sells for 40% less than work by male artists. Their work also represents just a small sliver of what's displayed in museums. So, how did women get shut out of the art world?</description>
