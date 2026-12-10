@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Wed, 09 Dec 2026 08:00:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 08:00:12 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Buddhists, Sociopaths And The Art Of Investing</title>
+      <description>There's been a lot of troubling economic and political news over the last few years. In spite of that, the stock market has just kept on climbing.</description>
+      <pubDate>Thu, 23 Jan 2020 18:41:17 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/23/799051039/buddhists-sociopaths-and-the-art-of-investing</link>
+      <guid isPermaLink="false">799051039</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200123_indicator_200123_batnick_markets_final-230df43b-47f8-4cba-b380-5701b0bd1ec4.mp3?d=599&amp;size=9564101&amp;e=799051039&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9564101" type="audio/mpeg" />
+      <itunes:title>Buddhists, Sociopaths And The Art Of Investing</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Dueling Indicators: Stock Market Edition</title>
       <description>Stacey and Cardiff face off on the question of whether the stock market is overvalued or undervalued.</description>
