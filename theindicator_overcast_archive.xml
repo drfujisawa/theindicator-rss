@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Thu, 10 Dec 2026 08:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:00:17 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Fun Fact Friday: Aggressively Passive Edition</title>
+      <description>Cardiff is back to present three economic facts for Stacey to deem fun, not fun, or just plain fascinating.</description>
+      <pubDate>Fri, 24 Jan 2020 17:30:15 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/24/799390322/fun-fact-friday-aggressively-passive-edition</link>
+      <guid isPermaLink="false">799390322</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200124_indicator_200124_fun_facts_friday_final-10238727-9cee-4599-b397-1db5ba1ba3c6.mp3?d=596&amp;size=9529073&amp;e=799390322&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9529073" type="audio/mpeg" />
+      <itunes:title>Fun Fact Friday: Aggressively Passive Edition</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Buddhists, Sociopaths And The Art Of Investing</title>
       <description>There's been a lot of troubling economic and political news over the last few years. In spite of that, the stock market has just kept on climbing.</description>
