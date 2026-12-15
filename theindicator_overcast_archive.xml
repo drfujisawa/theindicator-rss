@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 08:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:00:04 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Weird (Amazon) Flex, But Okay</title>
+      <description>Nearly half of Amazon's packages are delivered not by UPS or USPS, but by the company itself. Amazon employs thousands of gig workers to make its deliveries, administering them through an app called Amazon Flex.</description>
+      <pubDate>Tue, 28 Jan 2020 18:00:00 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/28/800620890/weird-amazon-flex-but-okay</link>
+      <guid isPermaLink="false">800620890</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200128_indicator_200127_amazon_flex_final_-9152cd76-efde-4d4d-a078-2cf05882f7e1.mp3?d=574&amp;size=9167951&amp;e=800620890&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9167951" type="audio/mpeg" />
+      <itunes:title>Weird (Amazon) Flex, But Okay</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>The Indicator Plays 'Ms. Monopoly'</title>
       <description>Monopoly recently rolled out a version of its classic board game, meant to highlight female contributions to the economy as well as women's economic issues. Today on the show, we play Ms. Monopoly.</description>
