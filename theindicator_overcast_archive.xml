@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 08:00:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:16 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>American Dynamism In Decline</title>
+      <description>America has a hard-earned reputation for being the most dynamic economy on the globe. But that dynamism could be waning.</description>
+      <pubDate>Thu, 30 Jan 2020 16:20:00 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/30/801325818/american-dynamism-in-decline</link>
+      <guid isPermaLink="false">801325818</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200130_indicator_200129_american_dynamism_final-d0aea9fd-d6a9-4bee-b5b7-65f4dd2f66e6.mp3?d=593&amp;size=9467357&amp;e=801325818&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9467357" type="audio/mpeg" />
+      <itunes:title>American Dynamism In Decline</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>The Economic Impact Of An Infectious Disease</title>
       <description>As the coronavirus spreads internationally, we wanted to know what it looks like when an infectious disease shuts down one of the world's largest economies. We speak with NPR Beijing correspondent, Emily Feng.</description>
