@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>A Business Owner's View On Brexit</title>
+      <description>Today is Brexit Day. As of 11:00pm tonight (GMT), the UK will no longer be part of the European Union. We spoke to a small business owner about what that might mean.</description>
+      <pubDate>Fri, 31 Jan 2020 17:16:03 -0500</pubDate>
+      <link>https://www.npr.org/2020/01/31/801715364/a-business-owners-view-on-brexit</link>
+      <guid isPermaLink="false">801715364</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/01/20200131_indicator_200131_brexit_final_2-facb4d84-ba2a-4c65-b2b2-618c351d4459.mp3?d=586&amp;size=9366860&amp;e=801715364&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9366860" type="audio/mpeg" />
+      <itunes:title>A Business Owner's View On Brexit</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>American Dynamism In Decline</title>
       <description>America has a hard-earned reputation for being the most dynamic economy on the globe. But that dynamism could be waning.</description>
