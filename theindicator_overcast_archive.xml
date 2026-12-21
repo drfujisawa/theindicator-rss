@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Sat, 19 Dec 2026 20:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:00:12 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Peak Misery And The Happiness Curve</title>
+      <description>How do you measure happiness? Economist David Blanchflower says age has a lot to do with it.</description>
+      <pubDate>Tue, 04 Feb 2020 18:15:04 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/04/802781417/peak-misery-and-the-happiness-curve</link>
+      <guid isPermaLink="false">802781417</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200204_indicator_200204_blanchflower_peak_misery_final-f7f24f29-589f-4e8d-9902-0a50a90bdb53.mp3?d=582&amp;size=9296387&amp;e=802781417&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9296387" type="audio/mpeg" />
+      <itunes:title>Peak Misery And The Happiness Curve</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Even The Facts Are Polarized</title>
       <description>As Iowans prepare to make their selection for the Democratic presidential nominee, a new study sheds light on just how polarized Americans are, even when it comes to reality itself.</description>
