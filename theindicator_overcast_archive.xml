@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 08:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Triple-A Ratings Are So Yesterday</title>
+      <description>It used to be that companies strove for the best credit rating possible. Today, however, almost everyone's happy to slide by with a barely passing grade.</description>
+      <pubDate>Wed, 05 Feb 2020 18:21:00 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/05/803201941/triple-a-ratings-are-so-yesterday</link>
+      <guid isPermaLink="false">803201941</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200205_indicator_200205_bbb_bubble_final-d7c117b6-8b0d-4b0f-8e9b-a6171ad9ab02.mp3?d=599&amp;size=9565769&amp;e=803201941&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9565769" type="audio/mpeg" />
+      <itunes:title>Triple-A Ratings Are So Yesterday</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Peak Misery And The Happiness Curve</title>
       <description>How do you measure happiness? Economist David Blanchflower says age has a lot to do with it.</description>
