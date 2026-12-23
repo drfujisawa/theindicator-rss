@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 08:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Betting On The Oscars</title>
+      <description>Betting on the Oscars is now legal in New Jersey and Indiana, so we went down to Atlantic City to place a bet on Best Picture. And we spoke to a few experts beforehand to understand how to make a better bet.</description>
+      <pubDate>Thu, 06 Feb 2020 17:08:28 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/06/803540265/betting-on-the-oscars</link>
+      <guid isPermaLink="false">803540265</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200206_indicator_200206_oscars_betting_final-80e3c1b5-3dae-4e58-a650-55ea7aa52d92.mp3?d=595&amp;size=9511142&amp;e=803540265&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9511142" type="audio/mpeg" />
+      <itunes:title>Betting On The Oscars</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Triple-A Ratings Are So Yesterday</title>
       <description>It used to be that companies strove for the best credit rating possible. Today, however, almost everyone's happy to slide by with a barely passing grade.</description>
