@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 08:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:00:11 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Jobs Friday: The Racial Unemployment Gap</title>
+      <description>The unemployment rate for black workers is roughly twice that of white workers - and has been for half a century. Today we discuss the reasons for the gap, and how to shrink it.</description>
+      <pubDate>Fri, 07 Feb 2020 16:31:42 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/07/803914079/jobs-friday-the-racial-unemployment-gap</link>
+      <guid isPermaLink="false">803914079</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200207_indicator_200207_jobs_friday_draft-e5fdcb82-5efb-4780-85b7-c25225181720.mp3?d=549&amp;size=8775971&amp;e=803914079&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="8775971" type="audio/mpeg" />
+      <itunes:title>Jobs Friday: The Racial Unemployment Gap</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Betting On The Oscars</title>
       <description>Betting on the Oscars is now legal in New Jersey and Indiana, so we went down to Atlantic City to place a bet on Best Picture. And we spoke to a few experts beforehand to understand how to make a better bet.</description>
