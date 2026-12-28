@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Thu, 24 Dec 2026 08:00:11 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:00:12 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Coronavirus And The Global Economy</title>
+      <description>The coronavirus has sickened more than 40,000 people and killed more than 900. In addition to that devastating human toll, the outbreak is likely to have economically destructive effects as well.</description>
+      <pubDate>Mon, 10 Feb 2020 17:23:39 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/10/804636007/coronavirus-and-the-global-economy</link>
+      <guid isPermaLink="false">804636007</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200210_indicator_200210_zandi_coronavirus_final-fe02116d-4354-4def-b89b-3dc82131c465.mp3?d=579&amp;size=9250517&amp;e=804636007&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9250517" type="audio/mpeg" />
+      <itunes:title>Coronavirus And The Global Economy</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Jobs Friday: The Racial Unemployment Gap</title>
       <description>The unemployment rate for black workers is roughly twice that of white workers - and has been for half a century. Today we discuss the reasons for the gap, and how to shrink it.</description>
