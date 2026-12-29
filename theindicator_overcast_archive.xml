@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Mon, 28 Dec 2026 08:00:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>Why Cheap Solar Could Save the World</title>
+      <description>In the last fifteen years, the cost of solar energy has declined so sharply that it has recently become the cheapest form of energy in the world. Now, major companies are jumping in to invest, but will the markets follow?</description>
+      <pubDate>Tue, 11 Feb 2020 17:44:00 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/11/804985258/why-cheap-solar-could-save-the-world</link>
+      <guid isPermaLink="false">804985258</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200211_indicator_200211_solar_cost__final-246e6cf3-8f39-4fc7-af80-567f9d4ec807.mp3?d=581&amp;size=9275954&amp;e=804985258&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9275954" type="audio/mpeg" />
+      <itunes:title>Why Cheap Solar Could Save the World</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Coronavirus And The Global Economy</title>
       <description>The coronavirus has sickened more than 40,000 people and killed more than 900. In addition to that devastating human toll, the outbreak is likely to have economically destructive effects as well.</description>
