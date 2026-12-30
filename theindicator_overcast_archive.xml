@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 08:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>The First Milestone In The History of Economics</title>
+      <description>The first milestone in the history of economics was an 8th century B.C. poem — a lecture by an ancient Greek poet to his deadbeat brother.</description>
+      <pubDate>Wed, 12 Feb 2020 17:04:12 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/12/805423162/the-first-milestone-in-the-history-of-economics</link>
+      <guid isPermaLink="false">805423162</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200212_indicator_200212_hesiod_final-3143af75-7e5e-49d9-b3a0-dcb668f5d6cd.mp3?d=591&amp;size=9449843&amp;e=805423162&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="9449843" type="audio/mpeg" />
+      <itunes:title>The First Milestone In The History of Economics</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Why Cheap Solar Could Save the World</title>
       <description>In the last fifteen years, the cost of solar energy has declined so sharply that it has recently become the cheapest form of energy in the world. Now, major companies are jumping in to invest, but will the markets follow?</description>
