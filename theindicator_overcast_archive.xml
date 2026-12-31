@@ -22,9 +22,20 @@
       <title>The Indicator from Planet Money</title>
       <link>https://www.npr.org/podcasts/510325/the-indicator-from-planet-money</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 08:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:10 +0000</lastBuildDate>
     <media:restriction type="country" relationship="allow">ad ar at au be bg bo br ca ch cl co cr cy cz de dk do ec ee es fi fr gb gr gt hn hu id ie il is it jp li lt lu lv mc mt mx my ni nl no nz pa pe pl pt py ro se sk sv th us uy za</media:restriction>
     <podcast:funding url="https://plus.npr.org/?utm_source=podcast_rss_funding_tag">Support NPR by enrolling in NPR+!</podcast:funding>
+    <item>
+      <title>For Rent: Fast Fashion</title>
+      <description>Buy or rent? That's becoming a question for manufacturers of more and more types of products. Now fast fashion brands are trying to get in on the movement, too.</description>
+      <pubDate>Thu, 13 Feb 2020 18:18:57 -0500</pubDate>
+      <link>https://www.npr.org/2020/02/13/805821902/for-rent-fast-fashion</link>
+      <guid isPermaLink="false">805821902</guid>
+      <enclosure url="https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/ondemand.npr.org/anon.npr-podcasts/podcast/npr/indicator/2020/02/20200213_indicator_h_and_m_rentals_final-a6ecbe4e-59ce-4b3f-b066-a0284efa4351.mp3?d=550&amp;size=8786813&amp;e=805821902&amp;t=podcast&amp;p=510325&amp;sc=siteplayer&amp;aw_0_1st.playerid=siteplayer" length="8786813" type="audio/mpeg" />
+      <itunes:title>For Rent: Fast Fashion</itunes:title>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>The First Milestone In The History of Economics</title>
       <description>The first milestone in the history of economics was an 8th century B.C. poem — a lecture by an ancient Greek poet to his deadbeat brother.</description>
